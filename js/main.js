@@ -104,6 +104,17 @@
     });
   });
 
+  // Testimoni: panel semua ulasan, buka dan tutup
+  var ulasanToggle = document.querySelector('.ulasan-toggle');
+  if (ulasanToggle) {
+    var ulasanWrap = ulasanToggle.closest('.ulasan-wrap');
+    ulasanToggle.addEventListener('click', function(){
+      var open = ulasanWrap.classList.toggle('open');
+      ulasanToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ulasanToggle.firstChild.textContent = open ? 'Sembunyikan ulasan ' : 'Lihat semua ulasan ';
+    });
+  }
+
   // Form mini: susun pesan WhatsApp dari isian, tanpa menyimpan data
   var fNama=document.getElementById('f-nama'), fLay=document.getElementById('f-layanan'),
       fButuh=document.getElementById('f-butuh'), fKirim=document.getElementById('f-kirim'),
