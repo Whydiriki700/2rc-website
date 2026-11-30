@@ -97,6 +97,8 @@ h1,h2,h3{font-family:'Poppins',sans-serif;line-height:1.18;letter-spacing:-0.01e
 .pair .sol a{font-weight:600;color:var(--green);text-decoration:none;white-space:nowrap}
 .pair .sol a:hover{text-decoration:underline}
 .works{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+#portofolio{background:var(--surface);padding-bottom:64px}
+#portofolio .wrap{max-width:1240px}
 @media (min-width:901px){.work.span-2{grid-column:span 2}}
 .work{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .16s var(--ease),border-color .16s var(--ease);display:flex;flex-direction:column}
 .work:hover{transform:translateY(-2px);border-color:var(--brand)}
