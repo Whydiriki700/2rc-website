@@ -111,7 +111,7 @@ h1,h2,h3{font-family:'Poppins',sans-serif;line-height:1.18;letter-spacing:-0.01e
 /* footer */
 .site-footer{background:var(--ink);color:#F6F5F3;margin-top:72px;padding:48px 0 34px}
 .foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:28px}
-.site-footer img{height:44px;width:auto;background:rgba(246,245,243,.94);border-radius:8px;padding:5px 8px}
+.site-footer img{height:52px;width:auto}
 .site-footer .tag{font-family:'Poppins',sans-serif;font-weight:600;margin:12px 0 8px}
 .site-footer p,.site-footer a{color:rgba(246,245,243,.78);font-size:14px}
 .site-footer a{text-decoration:none}
