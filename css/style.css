@@ -41,7 +41,7 @@ h1,h2,h3{font-family:'Poppins',sans-serif;line-height:1.18;letter-spacing:-0.01e
 .hero .sub{color:var(--ink-soft);font-size:17px;max-width:620px;margin:16px 0 26px}
 .hero-cta{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 .btn-hero{padding:14px 28px;font-size:16px;min-height:52px}
-.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);margin-top:44px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 24px rgba(34,56,74,.06);text-decoration:none;overflow:hidden}
+.stat-strip{display:grid;grid-template-columns:repeat(3,1fr);margin-top:44px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 24px rgba(34,56,74,.06);text-decoration:none;overflow:hidden}
 .stat-strip .cell{padding:20px 22px;display:flex;flex-direction:column}
 .stat-strip .cell + .cell{border-left:1px solid var(--line)}
 .stat-strip .num{font-family:'Poppins',sans-serif;font-weight:800;font-size:30px;line-height:1.1}
@@ -114,7 +114,7 @@ h1,h2,h3{font-family:'Poppins',sans-serif;line-height:1.18;letter-spacing:-0.01e
 .work .meta a{font-weight:600;font-size:13.5px;color:var(--green);text-decoration:none}
 .work .meta a:hover{text-decoration:underline}
 .after-works{margin-top:26px;font-size:15px}
-.bukti-deck{display:grid;grid-template-columns:repeat(4,1fr);background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 24px rgba(34,56,74,.05);overflow:hidden}
+.bukti-deck{display:grid;grid-template-columns:repeat(3,1fr);background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 24px rgba(34,56,74,.05);overflow:hidden}
 .bukti-deck .bcell{padding:26px 24px}
 .bukti-deck .bcell + .bcell{border-left:1px solid var(--line)}
 .bukti-deck .num{font-family:'Poppins',sans-serif;font-weight:800;font-size:36px;line-height:1.05}
