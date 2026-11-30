@@ -14,19 +14,23 @@
     revealEls.forEach(function(el){ ro.observe(el); });
   }
 
-  // Bilah lengket mobile: muncul sesudah Layanan mulai terlewati, hilang saat pita CTA terlihat
+  // Bilah lengket mobile: muncul sesudah Layanan mulai terlewati, hilang saat pita CTA atau form terlihat
   var bar = document.querySelector('.sticky-bar');
   var firstCards = document.querySelector('#layanan .cards');
   var cta = document.getElementById('pesan');
+  var formCard = document.getElementById('form-wa');
   if (bar && firstCards && cta && 'IntersectionObserver' in window) {
-    var pastLayanan = false, ctaVisible = false;
-    function apply(){ bar.classList.toggle('show', pastLayanan && !ctaVisible); }
+    var pastLayanan = false, ctaVisible = false, formVisible = false;
+    function apply(){ bar.classList.toggle('show', pastLayanan && !ctaVisible && !formVisible); }
     new IntersectionObserver(function(es){
       es.forEach(function(e){ pastLayanan = !e.isIntersecting && e.boundingClientRect.bottom < 0; apply(); });
     }, {threshold:0}).observe(firstCards);
     new IntersectionObserver(function(es){
       es.forEach(function(e){ ctaVisible = e.isIntersecting; apply(); });
     }, {threshold:.05}).observe(cta);
+    if (formCard) new IntersectionObserver(function(es){
+      es.forEach(function(e){ formVisible = e.isIntersecting; apply(); });
+    }, {threshold:.05}).observe(formCard);
   }
 
   // Portofolio: poster dulu, video dibuat saat diklik (satu aktif, dilepas saat diganti/ditutup)
@@ -71,5 +75,37 @@
         video.play().catch(function(){});
       });
     });
+  });
+
+  // FAQ: satu terbuka dalam satu waktu
+  var faqs = document.querySelectorAll('details.faq');
+  faqs.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if (d.open) faqs.forEach(function(o){ if(o!==d) o.open=false; });
+    });
+  });
+
+  // Form mini: susun pesan WhatsApp dari isian, tanpa menyimpan data
+  var fNama=document.getElementById('f-nama'), fLay=document.getElementById('f-layanan'),
+      fButuh=document.getElementById('f-butuh'), fKirim=document.getElementById('f-kirim'),
+      fSalin=document.getElementById('f-salin'), fNote=document.getElementById('f-note');
+  function susunPesan(){
+    var nama=(fNama.value||'').trim(), lay=fLay.value, butuh=(fButuh.value||'').trim();
+    if(!nama && !lay && !butuh) return 'Halo 2RC, saya ingin bertanya tentang layanan 2RC Digital Creative.';
+    var parts=['Halo 2RC.'];
+    if(nama) parts.push('Saya '+nama+'.');
+    if(lay) parts.push('Saya ingin memesan '+lay+'.');
+    if(butuh) parts.push('Kebutuhan saya: '+butuh);
+    return parts.join(' ');
+  }
+  if (fKirim) fKirim.addEventListener('click', function(){
+    window.open('https://wa.me/6281554034879?text='+encodeURIComponent(susunPesan()), '_blank', 'noopener');
+  });
+  if (fSalin) fSalin.addEventListener('click', function(){
+    var teks = susunPesan();
+    function done(){ if(fNote) fNote.textContent='Pesan tersalin. Tempelkan di WhatsApp 0815-5403-4879.'; }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(teks).then(done, function(){ if(fNote) fNote.textContent='Salin manual pesan ini: '+teks; });
+    } else if (fNote) { fNote.textContent='Salin manual pesan ini: '+teks; }
   });
 })();
