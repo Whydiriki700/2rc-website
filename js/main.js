@@ -85,6 +85,25 @@
     });
   });
 
+  // Harga: akordeon kartu paket, satu terbuka dalam satu kelompok
+  document.querySelectorAll('.paket-group').forEach(function(group){
+    var heads = group.querySelectorAll('.paket-head');
+    heads.forEach(function(head){
+      head.addEventListener('click', function(){
+        var card = head.closest('.paket');
+        var wasOpen = card.classList.contains('open');
+        group.querySelectorAll('.paket.open').forEach(function(c){
+          c.classList.remove('open');
+          c.querySelector('.paket-head').setAttribute('aria-expanded','false');
+        });
+        if (!wasOpen) {
+          card.classList.add('open');
+          head.setAttribute('aria-expanded','true');
+        }
+      });
+    });
+  });
+
   // Form mini: susun pesan WhatsApp dari isian, tanpa menyimpan data
   var fNama=document.getElementById('f-nama'), fLay=document.getElementById('f-layanan'),
       fButuh=document.getElementById('f-butuh'), fKirim=document.getElementById('f-kirim'),
