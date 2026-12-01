@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://whydiriki700.github.io/2rc-website/assets/og-image.jpg">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preload" href="assets/fonts/poppins-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=13">
+<link rel="stylesheet" href="css/style.css?v=14">
 <style>
 #opn{position:fixed;inset:0;z-index:200;background-color:#EDEFF0;background-image:radial-gradient(ellipse 75% 60% at 50% 45%,#E0E3E5 0%,rgba(224,227,229,0) 70%);display:flex;align-items:center;justify-content:center;touch-action:none;overscroll-behavior:contain;animation:opnOut .32s cubic-bezier(0.22,1,0.36,1) 6.68s both,opnGate .01s linear 6.68s both}
 .opn-box{position:relative;width:min(340px,68vw);aspect-ratio:200/129;animation:opnBox .32s cubic-bezier(0.22,1,0.36,1) 6.68s both}
@@ -199,30 +199,80 @@
     <div class="wrap">
       <div class="sec-head reveal">
         <p class="eyebrow" data-i18n="k140">&mdash; 01 &middot; Layanan</p>
-        <h2 data-i18n="k148">Tiga Kelompok <span class="accent">Layanan</span></h2>
-        <p data-i18n="k200">Pilih sesuai kebutuhan Anda. Setiap kelompok mempunyai angka penjualannya masing-masing, dan setiap kartu membawa pintunya sendiri.</p>
+        <h2 data-i18n="k148">Enam <span class="accent">Layanan</span> Utama</h2>
+        <p data-i18n="k200">Semua layanan 2RC ada di satu daftar ini: video pendek untuk jualan, pembuka kanal, video panjang, motion graphic identitas, dan animasi. Setiap kartu membawa buktinya masing masing dan pintunya sendiri; untuk layanan yang baru, statusnya kami tulis apa adanya.</p>
       </div>
 
-      <div class="group-head reveal"><span class="gnum">01</span><div><h3 data-i18n="k205">Edit Video</h3><p data-i18n="k206">Video vertikal, pembuka kanal, sampai video panjang, dikerjakan dari bahan mentah Anda.</p></div></div>
+      <nav class="sekilas reveal">
+        <a href="#layanan-short" data-i18n="k410">Short Cinematic</a>
+        <a href="#layanan-opening" data-i18n="k411">Opening, Intro, Bumper</a>
+        <a href="#layanan-youtube-long" data-i18n="k412">Video YouTube Long</a>
+        <a href="#layanan-motion" data-i18n="k413">Motion Graphic Identitas</a>
+        <a href="#layanan-animasi-2d" data-i18n="k414">Animasi 2D</a>
+        <a href="#layanan-animasi-3d" data-i18n="k415">Animasi 3D</a>
+      </nav>
+
       <div class="cards vcards">
-        <article class="card hcard reveal">
+        <article class="card hcard reveal" id="layanan-short">
           <div class="thumb icon-thumb"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.2 9.8v4.4l4-2.2z" fill="currentColor" stroke="none"/></svg></div>
           <div class="hbody">
-            <h3>Shorts Cinematic</h3>
-            <p data-i18n="k265">Edit video vertikal sinematik untuk konten produk dan promosi, dengan ritme potongan cepat dan tampilan yang rapi.</p>
-            <p class="proof" data-i18n="k156">Terjual 365 · Rating 4,84 dari 37 ulasan</p>
-            <div class="chips"><span data-i18n="k211">Vertikal 9:16</span><span data-i18n="k212">Konten produk dan promosi</span></div>
-            <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Shorts%20Cinematic." target="_blank" rel="noopener" data-i18n="k322">Pesan Shorts Cinematic</a><a class="go" href="https://shopee.co.id/product/797551016/22159356596" target="_blank" rel="noopener" data-i18n="k135">Lihat di Shopee</a></div>
+            <h3>Short Cinematic</h3>
+            <p data-i18n="k265">Edit video vertikal untuk jualan: potongan mengikuti ketukan musik dan pergantian kalimat, hook di detik pertama, caption kata per kata yang sinkron dengan suara, dan teks besar di zona aman frame.</p>
+            <p class="proof" data-i18n="k156">Terjual 365 &middot; Rating 4,84 dari 37 ulasan</p>
+            <div class="platforms"><img src="assets/platform-youtube.svg" alt="YouTube Shorts" data-i18n-alt="k416"><img src="assets/platform-tiktok.svg" alt="TikTok" data-i18n-alt="k417"><img src="assets/platform-instagram.svg" alt="Instagram Reels" data-i18n-alt="k418"></div>
+            <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Short%20Cinematic." target="_blank" rel="noopener" data-i18n="k322">Pesan Short Cinematic</a><a class="go" href="https://shopee.co.id/product/797551016/22159356596" target="_blank" rel="noopener" data-i18n="k135">Lihat di Shopee</a></div>
           </div>
         </article>
-        <article class="card hcard reveal">
+        <article class="card hcard reveal" id="layanan-opening">
           <div class="thumb icon-thumb"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8.5"/><path d="M10.2 9.6v4.8L14.6 12z" fill="currentColor" stroke="none"/></svg></div>
           <div class="hbody">
-            <h3>Opening Intro</h3>
-            <p data-i18n="k266">Video pembuka, intro, dan bumper animasi untuk kanal YouTube dan konten rutin, disesuaikan dengan identitas kanal Anda.</p>
-            <p class="proof" data-i18n="k157">Terjual 35 · Rating 4,88 dari 8 ulasan</p>
-            <div class="chips"><span data-i18n="k213">YouTube</span><span data-i18n="k214">Intro dan bumper</span></div>
-            <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Opening%20Intro." target="_blank" rel="noopener" data-i18n="k323">Pesan Opening Intro</a><a class="go" href="https://shopee.co.id/product/797551016/25022532966" target="_blank" rel="noopener" data-i18n="k135">Lihat di Shopee</a></div>
+            <h3>Opening, Intro, Bumper</h3>
+            <p data-i18n="k266">Pembuka kanal dengan animasi logo berlapis, elemen masuk bertahap lapis demi lapis, partikel yang mengikuti gerak elemen utama, dan bunyi penutup yang jatuh tepat saat logo terkunci utuh. Durasi 5 sampai 30 detik.</p>
+            <p class="proof" data-i18n="k157">Terjual 35 &middot; Rating 4,88 dari 8 ulasan, rating tertinggi untuk produk video kami</p>
+            <div class="platforms"><img src="assets/platform-youtube.svg" alt="YouTube" data-i18n-alt="k419"><span class="pchip" data-i18n="k214">Intro dan Bumper</span></div>
+            <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Opening%2C%20Intro%2C%20Bumper." target="_blank" rel="noopener" data-i18n="k323">Pesan Opening, Intro, Bumper</a><a class="go" href="https://shopee.co.id/product/797551016/25022532966" target="_blank" rel="noopener" data-i18n="k135">Lihat di Shopee</a></div>
+          </div>
+        </article>
+        <article class="card hcard reveal" id="layanan-youtube-long">
+          <div class="thumb icon-thumb"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg></div>
+          <div class="hbody">
+            <h3>Video YouTube Long</h3>
+            <p data-i18n="k268">Edit video panjang untuk kanal YouTube dengan struktur cerita yang utuh, teks penjelas yang mengikuti pergantian bagian, dan pergantian visual berkala supaya durasi panjang tidak monoton.</p>
+            <p class="proof" data-i18n="k159">Mulai Rp125.000 di Shopee &middot; 0 terjual, ditulis apa adanya</p>
+            <p class="fact" data-i18n="k420">Buktinya ada di proyek: video lirik klien yang disetujui pembeli pada 27 November 2026, dan karya video panjang klien sejak 2024.</p>
+            <div class="chips"><span data-i18n="k216">Hingga 4K</span><span data-i18n="k217">Revisi 3 kali</span></div>
+            <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Video%20YouTube%20Long." target="_blank" rel="noopener" data-i18n="k325">Pesan Video YouTube Long</a><a class="go" href="https://shopee.co.id/product/797551016/26477585148" target="_blank" rel="noopener" data-i18n="k135">Lihat di Shopee</a></div>
+          </div>
+        </article>
+        <article class="card hcard reveal" id="layanan-motion">
+          <div class="thumb icon-thumb"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="13" y="4" width="7" height="7" rx="1.5"/><circle cx="16.5" cy="16.5" r="3.5"/><path d="M3 8h6M5 12.5H11M3 17h5" stroke-linecap="round"/></svg></div>
+          <div class="hbody">
+            <h3>Motion Graphic Identitas <span class="tag-mini" data-i18n="k421">Andalan premium</span></h3>
+            <p data-i18n="k422">Animasi logo dan identitas yang digambar mengikuti makna dan filosofi usaha Anda, muncul bertahap tahap demi tahap yang bisa dijelaskan maknanya, dengan konsultasi arah identitas sebelum produksi.</p>
+            <p class="proof" data-i18n="k423">Bukti proyek: video logo Perumda Pasar Kota Bandung, selesai, dibayar lunas, dan tayang di portofolio kami</p>
+            <p class="fact" data-i18n="k424">Anda menerima video logo MP4 plus berkas logo statis untuk dipakai di semua media.</p>
+            <div class="chips"><span data-i18n="k425">Logo dan Identitas Bergerak</span><span data-i18n="k426">Konsultasi Arah Dulu</span></div>
+            <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Motion%20Graphic%20Identitas." target="_blank" rel="noopener" data-i18n="k427">Pesan Motion Graphic Identitas</a><a class="go" href="#portofolio" data-i18n="k428">Lihat di Portofolio</a></div>
+          </div>
+        </article>
+        <article class="card hcard reveal" id="layanan-animasi-2d">
+          <div class="thumb icon-thumb"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="6" width="13" height="13" rx="2"/><path d="M8 3.5h11a2 2 0 0 1 2 2V16"/><circle cx="9.5" cy="12.5" r="2.2"/><path d="M5.5 19c.6-1.8 2.1-2.7 4-2.7s3.4.9 4 2.7" stroke-linecap="round"/></svg></div>
+          <div class="hbody">
+            <h3>Animasi 2D <span class="tag-mini" data-i18n="k429">Layanan baru</span></h3>
+            <p data-i18n="k430">Animasi karakter dua dimensi potong atas, wajah, bahu, dan dada atas, dengan gerak mulut mengikuti suara narasi, animasi kedip, dan gerak elemen mengikuti irama suara dan musik.</p>
+            <p class="proof" data-i18n="k431">Tekniknya terbukti di produksi internal kami yang berjalan; penjualan kategori ini di toko belum ada, ditulis apa adanya.</p>
+            <div class="chips"><span data-i18n="k432">Karakter dan Maskot</span><span data-i18n="k433">Vertikal 9:16</span></div>
+            <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Animasi%202D." target="_blank" rel="noopener" data-i18n="k434">Pesan Animasi 2D</a><a class="go" href="#animasi" data-i18n="k435">Lihat Sampel Gaya</a></div>
+          </div>
+        </article>
+        <article class="card hcard reveal" id="layanan-animasi-3d">
+          <div class="thumb icon-thumb"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3.5 19 7.5v8L12 19.5 5 15.5v-8z" stroke-linejoin="round"/><path d="M5 7.5 12 11.5 19 7.5M12 11.5v8" stroke-linejoin="round"/></svg></div>
+          <div class="hbody">
+            <h3>Animasi 3D <span class="tag-mini" data-i18n="k436">Tahap awal</span></h3>
+            <p data-i18n="k437">Animasi tiga dimensi dengan modeling dan render Blender untuk objek dan adegan sederhana, untuk kebutuhan logo, produk, dan elemen pendukung video.</p>
+            <p class="proof" data-i18n="k438">Bukti kami saat ini adalah render uji internal, bukan proyek klien; layanan ini tampil apa adanya sebagai tahap awal.</p>
+            <div class="chips"><span data-i18n="k439">Model dan Render 3D</span><span data-i18n="k440">Objek dan Adegan Sederhana</span></div>
+            <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Animasi%203D." target="_blank" rel="noopener" data-i18n="k441">Pesan Animasi 3D</a><a class="go" href="#animasi" data-i18n="k442">Lihat Render Uji</a></div>
           </div>
         </article>
         <article class="card hcard reveal">
@@ -231,74 +281,10 @@
             <h3>Express Editing <span class="tag-mini" data-i18n="k279">Untuk kebutuhan mendesak</span></h3>
             <p data-i18n="k267">Edit video dengan pengerjaan kilat untuk kebutuhan yang mendesak, tanpa mengurangi kerapian hasil akhir.</p>
             <p class="proof" data-i18n="k158">Harga Rp89.000 di Shopee</p>
+            <div class="platforms"><img src="assets/platform-tiktok.svg" alt="TikTok" data-i18n-alt="k417"><img src="assets/platform-youtube.svg" alt="YouTube" data-i18n-alt="k419"><img src="assets/platform-instagram.svg" alt="Instagram" data-i18n-alt="k444"><img src="assets/platform-facebook.svg" alt="Facebook" data-i18n-alt="k445"></div>
             <div class="chips"><span data-i18n="k215">Pengerjaan 24 jam</span></div>
             <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Express%20Editing." target="_blank" rel="noopener" data-i18n="k324">Pesan Express Editing</a><a class="go" href="https://shopee.co.id/product/797551016/42758122838" target="_blank" rel="noopener" data-i18n="k135">Lihat di Shopee</a></div>
           </div>
-        </article>
-        <article class="card hcard reveal">
-          <div class="thumb icon-thumb"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg></div>
-          <div class="hbody">
-            <h3>Video YouTube</h3>
-            <p data-i18n="k268">Edit video panjang untuk kanal YouTube, tersedia hingga kualitas 4K dengan ketentuan revisi yang tertulis pada halaman produk.</p>
-            <p class="proof" data-i18n="k159">Mulai Rp125.000 di Shopee</p>
-            <div class="chips"><span data-i18n="k216">Hingga 4K</span><span data-i18n="k217">Revisi 3 kali</span></div>
-            <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Video%20YouTube." target="_blank" rel="noopener" data-i18n="k325">Pesan Video YouTube</a><a class="go" href="https://shopee.co.id/product/797551016/26477585148" target="_blank" rel="noopener" data-i18n="k135">Lihat di Shopee</a></div>
-          </div>
-        </article>
-        <article class="card hcard reveal">
-          <div class="thumb icon-thumb"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 18V5.5"/><path d="M20 18H6.5A2.5 2.5 0 0 0 4 20.5"/></svg></div>
-          <div class="hbody">
-            <h3>Expert EduPack</h3>
-            <p data-i18n="k269">Paket lima video konten edukasi teknis dengan subtitle dan caption profesional untuk pengajar, pelatih, dan pembuat kursus.</p>
-            <p class="proof" data-i18n="k160">Tersedia di Shopee</p>
-            <div class="chips"><span data-i18n="k218">5 video edukasi</span><span data-i18n="k219">Subtitle dan caption</span></div>
-            <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Expert%20EduPack." target="_blank" rel="noopener" data-i18n="k326">Pesan Expert EduPack</a><a class="go" href="https://shopee.co.id/product/797551016/43257944857" target="_blank" rel="noopener" data-i18n="k135">Lihat di Shopee</a></div>
-          </div>
-        </article>
-      </div>
-
-      <div class="group-head reveal"><span class="gnum">02</span><div><h3 data-i18n="k207">Convert dan Perapian Dokumen</h3><p data-i18n="k208">Berkas yang terkunci atau berantakan diubah menjadi dokumen yang dapat diedit dan rapi.</p></div></div>
-      <div class="cards">
-        <article class="card feature reveal">
-          <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3.5h7L19 8.5V20a1.5 1.5 0 0 1-1.5 1.5h-10A1.5 1.5 0 0 1 6 20V5A1.5 1.5 0 0 1 7 3.5z"/><path d="M13.5 3.5v5.5H19"/><path d="M9 14h6M9 17h6" stroke-linecap="round"/></svg></div>
-          <h3 data-i18n="k280">Convert File dan Perapian Dokumen</h3>
-          <p data-i18n="k270">Konversi PDF ke Word, Excel, dan PowerPoint (dan sebaliknya) beserta perapian hasil, dikerjakan dan diperiksa oleh manusia.</p>
-          <p class="proof" data-i18n="k161">Terjual 848 · Rating 4,44 dari 18 ulasan</p>
-          <div class="doc-actions">
-            <a class="btn btn-shopee" href="https://shopee.co.id/product/797551016/23484858095" target="_blank" rel="noopener">Chat dulu, kirim bahannya, baru checkout.</a>
-            <p class="doc-note" data-i18n="k196">Kebutuhan sederhana dapat Anda kerjakan sendiri secara gratis: <a class="text-link" href="https://whydiriki700.github.io/2rc-convert-web/">Kunjungi situs Convert 2RC</a></p>
-          </div>
-        </article>
-        <article class="card reveal">
-          <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="4" width="17" height="16" rx="2.5"/><path d="M3.5 9h17"/><path d="M7 14.5h6M7 17h4" stroke-linecap="round"/></svg></div>
-          <h3 data-i18n="k281">PDF Hasil Pindaian Menjadi Dokumen yang Dapat Diedit</h3>
-          <p data-i18n="k271">Dokumen hasil pindaian, seperti ijazah, KTP, dan berkas administrasi, diubah menjadi Word yang dapat diedit dan dirapikan strukturnya. Layanan ini dikerjakan manusia, bukan tool otomatis.</p>
-          <p class="proof" data-i18n="k162">Bagian dari layanan Convert File di Shopee</p>
-          <a class="go" href="https://shopee.co.id/product/797551016/23484858095" target="_blank" rel="noopener" data-i18n="k135">Lihat di Shopee</a>
-        </article>
-        <article class="card incl reveal">
-          <h3 data-i18n="k282">Yang Termasuk dan Tidak Termasuk</h3>
-          <div class="incl-cols">
-            <div><p class="incl-h yes" data-i18n="k197">Termasuk</p><ul><li data-i18n="k260">PDF teks menjadi Word, Excel, atau PowerPoint yang dapat diedit</li><li data-i18n="k261">Perapian tata letak hasil convert</li><li data-i18n="k262">Pemeriksaan hasil oleh manusia sebelum dikirim</li></ul></div>
-            <div><p class="incl-h no" data-i18n="k198">Tidak termasuk</p><ul><li data-i18n="k263">Dokumen pindaian tidak diproses tool otomatis; pindaian dikerjakan sebagai layanan manusia melalui chat</li><li data-i18n="k264">Hasil tool gratis bersifat apa adanya, tanpa perapian</li></ul></div>
-          </div>
-        </article>
-      </div>
-
-      <div class="group-head reveal"><span class="gnum">03</span><div><h3 data-i18n="k209">Desain</h3><p data-i18n="k210">Tampilan produk dan materi promosi yang rapi mengikuti identitas brand Anda.</p></div></div>
-      <div class="cards">
-        <article class="card reveal">
-          <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><circle cx="9" cy="9" r="1.8"/><path d="M4 18.5 10 13l3.5 3L17 12.5l3 3.5" stroke-linejoin="round"/></svg></div>
-          <h3 data-i18n="k283">Hapus Latar Foto Produk</h3>
-          <p data-i18n="k272">Latar foto produk dihapus dan dirapikan agar siap tampil di etalase toko dan materi promosi Anda.</p>
-          <p class="proof" data-i18n="k163">Mulai Rp19.000 per foto di Shopee</p>
-          <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Hapus%20Latar%20Foto%20Produk." target="_blank" rel="noopener" data-i18n="k327">Pesan Hapus Latar Foto</a><a class="go" href="https://shopee.co.id/product/797551016/54421904160" target="_blank" rel="noopener" data-i18n="k135">Lihat di Shopee</a></div>
-        </article>
-        <article class="card reveal">
-          <div class="ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 20.5 6.2 16 15.5 6.7a2 2 0 0 1 2.8 0l.9.9a2 2 0 0 1 0 2.8L10 19.7z"/><path d="M13.8 8.4l2.8 2.8"/></svg></div>
-          <h3 data-i18n="k284">Desain Konten</h3>
-          <p data-i18n="k273">Desain materi visual untuk kebutuhan promosi penjual online, mengikuti identitas brand Anda.</p>
-          <div class="card-actions"><a class="go wa" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20Desain%20Konten." target="_blank" rel="noopener" data-i18n="k328">Pesan Desain Konten</a></div>
         </article>
       </div>
     </div>
@@ -432,6 +418,29 @@
         </article>
       </div>
       <p class="after-works reveal"><span data-i18n="k408">Ingin logo untuk usaha Anda dirancang dengan ketelitian seperti ini?</span> <a class="text-link" href="https://wa.me/6281554034879" target="_blank" rel="noopener" data-i18n="k409">Chat WhatsApp</a></p>
+    </div>
+  </section>
+
+  <section id="animasi">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow" data-i18n="k446">Layanan Baru &middot; Animasi</p>
+        <h2 data-i18n="k447">Animasi <span class="accent">2D dan 3D</span></h2>
+        <p data-i18n="k448">Animasi adalah layanan terbaru 2RC. Anda membawa karakter, maskot, atau cerita; kami menggambar atau memodelkannya, lalu menggerakkannya menjadi video. Dua gambar di bawah ini adalah bahan internal kami, bukan pekerjaan untuk klien: format karakter 2D yang berjalan di produksi kami, dan render uji 3D internal kami.</p>
+      </div>
+      <div class="works">
+        <article class="work reveal">
+          <div class="logo-square"><img src="assets/media/animasi-2d.webp" alt="Sampel format animasi 2D, karakter berkacamata dengan gerak mulut" data-i18n-alt="k454" loading="lazy" decoding="async"></div>
+          <div class="meta"><p class="karya" data-i18n="k449">Sampel Format Produksi &middot; Animasi 2D</p><div class="chips"><span data-i18n="k450">Karakter 2D</span><span data-i18n="k451">Gerak Mulut dan Kedip</span></div><h3>Animasi 2D</h3><p data-i18n="k452">Format karakter yang berjalan di produksi kami: karakter potong atas dengan gerak mulut mengikuti narasi pada tempo alami dan animasi kedip, untuk maskot dan konten cerita.</p><p class="fact" data-i18n="k453">Berkas akhir MP4 vertikal 9:16; tekniknya terbukti di produksi internal, penawaran ke klien adalah langkah baru.</p><a href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Animasi%202D." target="_blank" rel="noopener" data-i18n="k434">Pesan Animasi 2D</a></div>
+        </article>
+        <article class="work reveal">
+          <div class="logo-square"><img src="assets/media/animasi-3d.webp" alt="Render uji internal animasi 3D, karakter balok melambai" data-i18n-alt="k460" loading="lazy" decoding="async"></div>
+          <div class="meta"><p class="karya" data-i18n="k455">Render Uji Internal &middot; Animasi 3D</p><div class="chips"><span data-i18n="k456">Model dan Render 3D</span><span data-i18n="k457">Blender Cycles</span></div><h3>Animasi 3D <span class="tag-mini" data-i18n="k436">Tahap awal</span></h3><p data-i18n="k458">Gambar ini adalah render uji dari rig karakter 3D internal kami, dibuat dengan Blender dan render Cycles. Ini bukti jalur alat kami jalan, bukan portofolio klien, dan memang kami tampilkan apa adanya.</p><p class="fact" data-i18n="k459">Cakupan tahap awal: objek dan adegan sederhana untuk logo, produk, dan elemen pendukung video.</p><a href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20memesan%20Animasi%203D." target="_blank" rel="noopener" data-i18n="k441">Pesan Animasi 3D</a></div>
+        </article>
+        <article class="work reveal">
+          <div class="meta"><p class="karya" data-i18n="k461">Animasi &middot; Cara Pesan</p><h3 data-i18n="k462">Yang Anda Terima</h3><ul class="incl-list"><li data-i18n="k463">Konsultasi karakter dan cerita lewat chat sebelum produksi.</li><li data-i18n="k464">Satu konsep gerak yang Anda setujui sebelum produksi penuh berjalan.</li><li data-i18n="k465">Berkas akhir MP4 siap unggah.</li><li data-i18n="k466">Arah vertikal atau horizontal mengikuti kanal Anda.</li></ul><p data-i18n="k467">Harga dan waktu pengerjaan disepakati tertulis di chat sebelum produksi dimulai, karena kebutuhan setiap animasi berbeda. Untuk Animasi 3D, cakupan tahap awalnya kami sepakati lebih dulu di chat yang sama.</p><a href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20bertanya%20tentang%20layanan%20Animasi." target="_blank" rel="noopener" data-i18n="k468">Chat WhatsApp untuk Bertanya</a></div>
+        </article>
+      </div>
     </div>
   </section>
 
@@ -640,7 +649,7 @@
   </a>
 </div>
 
-<script src="js/main.js?v=13" defer></script>
+<script src="js/main.js?v=14" defer></script>
   <div class="modal" id="modal-readme" hidden role="dialog" aria-modal="true" aria-labelledby="modal-readme-title"><div class="modal-backdrop" data-close></div><div class="modal-panel"><button class="modal-close" type="button" data-close data-i18n-aria="k348" aria-label="Tutup">&times;</button><h3 id="modal-readme-title">Readme</h3><p data-i18n="k304">Studio jasa edit video, convert dokumen, dan desain untuk penjual online dan UMKM.</p><p data-i18n="k349">Situs ini memuat tiga kelompok layanan: Edit Video, Convert dan Perapian Dokumen, serta Desain.</p><p data-i18n="k350">Pemesanan dilakukan melalui WhatsApp atau checkout pada listing layanan di Shopee. Tool convert gratis tersedia di <a class="text-link" href="https://whydiriki700.github.io/2rc-convert-web/">situs Convert 2RC</a>.</p></div></div>
   <div class="modal" id="modal-license" hidden role="dialog" aria-modal="true" aria-labelledby="modal-license-title"><div class="modal-backdrop" data-close></div><div class="modal-panel"><button class="modal-close" type="button" data-close data-i18n-aria="k348" aria-label="Tutup">&times;</button><h3 id="modal-license-title">License</h3><p data-i18n="k351">Seluruh konten situs ini dan karya dalam portofolio adalah milik 2RC Digital Creative dan klien masing-masing.</p><p data-i18n="k352">Dilarang memakai ulang, menyalin, atau memakai secara komersial konten dan karya tersebut tanpa izin tertulis dari pemiliknya.</p><p data-i18n="k353">Hasil layanan yang dibeli pembeli boleh dipakai pembeli sesuai kesepakatan pesanannya.</p></div></div>
 </body>
