@@ -114,6 +114,26 @@
   try { savedLang = localStorage.getItem('rc2lang'); } catch (e) {}
   if (savedLang === 'en') applyLang('en');
 
+  // Gerbang kelompok masuk hero (kontrak PM B): ditahan sampai opening memberi tanda selesai, gagal terbuka
+  var heroFired = false;
+  var heroQueue = [];
+  function heroTrigger(){
+    if (heroFired) return;
+    heroFired = true;
+    var q = heroQueue; heroQueue = [];
+    q.forEach(function(fn){ fn(); });
+  }
+  function heroGate(fn){ if (heroFired) fn(); else heroQueue.push(fn); }
+  var opnEl = document.getElementById('opn');
+  if (!opnEl || window.__openingSelesai) {
+    heroTrigger();
+  } else {
+    window.addEventListener('opening-selesai', heroTrigger);
+    var armHeroFallback = function(){ setTimeout(heroTrigger, 3000); };
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', armHeroFallback);
+    else armHeroFallback();
+  }
+
   var revealEls = document.querySelectorAll('.reveal');
   if (!reduced && 'IntersectionObserver' in window) {
     // Satu pola animasi scroll: kartu naik dari bawah secara berurutan dalam kelompoknya
@@ -126,15 +146,22 @@
     });
     // Judul section muncul per kata
     document.querySelectorAll('.sec-head h2, .hero h1').forEach(splitWords);
-    // Kata H1 tampil oleh kelas .in pada pembungkus hero yang ditambahkan saat muat
-    var heroEl = document.querySelector('.hero');
-    if (heroEl) heroEl.classList.add('in');
+    // Kata H1 tampil oleh kelas .in pada pembungkus hero, ditahan gerbang sampai opening selesai
+    heroGate(function(){
+      var heroEl = document.querySelector('.hero');
+      if (heroEl) heroEl.classList.add('in');
+    });
   }
   if (reduced || !('IntersectionObserver' in window)) {
     revealEls.forEach(function(el){ el.classList.add('in'); });
   } else {
     var ro = new IntersectionObserver(function(es){
-      es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target); } });
+      es.forEach(function(e){
+        if (!e.isIntersecting) return;
+        ro.unobserve(e.target);
+        if (e.target.closest('.hero')) heroGate(function(){ e.target.classList.add('in'); });
+        else e.target.classList.add('in');
+      });
     }, {threshold:.08});
     revealEls.forEach(function(el){ ro.observe(el); });
   }
@@ -172,10 +199,12 @@
       }
       requestAnimationFrame(frame);
     }
-    var cio = new IntersectionObserver(function(es){
-      es.forEach(function(e){ if (e.isIntersecting) { runCount(e.target); cio.unobserve(e.target); } });
-    }, {threshold:.4});
-    numEls.forEach(function(el){ cio.observe(el); });
+    heroGate(function(){
+      var cio = new IntersectionObserver(function(es){
+        es.forEach(function(e){ if (e.isIntersecting) { runCount(e.target); cio.unobserve(e.target); } });
+      }, {threshold:.4});
+      numEls.forEach(function(el){ cio.observe(el); });
+    });
   }
 
   // Kilau label Promo sekali saat Harga pertama terlihat; denyut WhatsApp sekali sesudah Harga terlewati
