@@ -205,13 +205,6 @@ h1,h2,h3{font-family:'Poppins',sans-serif;line-height:1.18;letter-spacing:-0.01e
 .platforms img{height:20px;width:auto;display:block}
 .platforms .pchip{font-size:12px;font-weight:600;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--ink-soft)}
 .hcard .fact{font-size:13.5px;font-weight:600;color:var(--ink)}
-.logo-square{position:relative;aspect-ratio:1/1;background:#e9e6e1;overflow:hidden}
-.logo-square img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.05);transition:transform .32s var(--ease)}
-.work.in .logo-square img{transform:scale(1)}
-.incl-list{list-style:none}
-.incl-list li{font-size:13.5px;color:var(--ink-soft);padding:6px 0 6px 20px;position:relative;border-bottom:1px solid var(--line)}
-.incl-list li:last-child{border-bottom:none}
-.incl-list li::before{content:'';position:absolute;left:0;top:13px;width:8px;height:8px;border-radius:50%;background:var(--green)}
 
 .sec-head .w{display:inline-block;opacity:0;transform:translateY(6px);transition:opacity .28s var(--ease),transform .28s var(--ease)}
 .sec-head.in .w{opacity:1;transform:none}
@@ -221,7 +214,6 @@ h1,h2,h3{font-family:'Poppins',sans-serif;line-height:1.18;letter-spacing:-0.01e
   .card,.btn,.work{transition:none}
   .work .poster-box img{transform:none;transition:none}
   .work .logo-box img{transform:none;transition:none}
-  .work .logo-square img{transform:none;transition:none}
   .sec-head .w{opacity:1;transform:none;transition:none}
 }
 @media (max-width:900px){
