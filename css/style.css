@@ -80,7 +80,7 @@ h1,h2,h3{font-family:'Poppins',sans-serif;line-height:1.18;letter-spacing:-0.01e
 .card-actions{display:flex;gap:18px;flex-wrap:wrap;margin-top:2px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
 .chips span{font-size:12px;font-weight:600;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--ink)}
-.hcard{display:flex;gap:16px;padding:18px;scroll-margin-top:84px}
+.hcard{display:flex;gap:16px;padding:18px}
 .hcard .thumb{width:118px;height:118px;flex:none;border-radius:10px;object-fit:cover;background:#e9e6e1}
 .hcard .icon-thumb{display:flex;align-items:center;justify-content:center;color:var(--brand);background:#fdf1e7;border:1px solid var(--line)}
 .hcard .hbody{min-width:0}
@@ -201,9 +201,6 @@ h1,h2,h3{font-family:'Poppins',sans-serif;line-height:1.18;letter-spacing:-0.01e
 .logo-box{position:relative;aspect-ratio:4/3;background:#e9e6e1;overflow:hidden}
 .logo-box img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.05);transition:transform .32s var(--ease)}
 .work.in .logo-box img{transform:scale(1)}
-.sekilas{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
-.sekilas a{font-size:13px;font-weight:600;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--ink);text-decoration:none;transition:border-color .16s var(--ease),color .16s var(--ease)}
-.sekilas a:hover{border-color:var(--brand);color:var(--brand)}
 .platforms{display:flex;align-items:center;flex-wrap:wrap;gap:20px;margin:2px 0 4px}
 .platforms img{height:20px;width:auto;display:block}
 .platforms .pchip{font-size:12px;font-weight:600;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--ink-soft)}
