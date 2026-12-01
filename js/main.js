@@ -129,7 +129,7 @@
     heroTrigger();
   } else {
     window.addEventListener('opening-selesai', heroTrigger);
-    var armHeroFallback = function(){ setTimeout(heroTrigger, 3000); };
+    var armHeroFallback = function(){ setTimeout(heroTrigger, 9000); };
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', armHeroFallback);
     else armHeroFallback();
   }
