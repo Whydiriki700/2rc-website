@@ -204,7 +204,7 @@ h1,h2,h3{font-family:'Poppins',sans-serif;line-height:1.18;letter-spacing:-0.01e
 .sekilas{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}
 .sekilas a{font-size:13px;font-weight:600;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:7px 14px;color:var(--ink);text-decoration:none;transition:border-color .16s var(--ease),color .16s var(--ease)}
 .sekilas a:hover{border-color:var(--brand);color:var(--brand)}
-.platforms{display:flex;align-items:center;gap:20px;margin:2px 0 4px}
+.platforms{display:flex;align-items:center;flex-wrap:wrap;gap:20px;margin:2px 0 4px}
 .platforms img{height:20px;width:auto;display:block}
 .platforms .pchip{font-size:12px;font-weight:600;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--ink-soft)}
 .hcard .fact{font-size:13.5px;font-weight:600;color:var(--ink)}
