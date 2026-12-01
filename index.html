@@ -22,7 +22,7 @@
 <meta name="twitter:image" content="https://whydiriki700.github.io/2rc-website/assets/og-image.jpg">
 <link rel="icon" href="assets/favicon.png">
 <link rel="preload" href="assets/fonts/poppins-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css?v=8">
+<link rel="stylesheet" href="css/style.css?v=9">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -71,6 +71,7 @@
 
 <main id="beranda">
   <div class="wrap hero">
+    <div class="hero-glow" aria-hidden="true"></div>
     <p class="eyebrow" data-i18n="k138">2RC Digital Creative</p>
     <h1 data-i18n="k274">Konten dan Dokumen yang Rapi, Siap <span class="accent">Jualan</span>.</h1>
     <p class="brandline">Elevating Brands. Digital First.</p>
@@ -80,9 +81,9 @@
       <a class="btn btn-outline btn-hero" href="#layanan" data-i18n="k278">Lihat Layanan</a>
     </div>
     <a class="stat-strip reveal" href="#bukti" aria-label="Lihat bukti angka keseluruhan toko Shopee 2RC Digital Agency" data-i18n-aria="k320">
-      <span class="cell"><span class="num">1.249</span><span class="lbl" data-i18n="k173">Produk terjual di toko Shopee</span></span>
-      <span class="cell"><span class="num">4,9</span><span class="lbl" data-i18n="k174">Rating keseluruhan toko</span></span>
-      <span class="cell"><span class="num">887</span><span class="lbl" data-i18n="k175">Penilaian dari pembeli</span></span>
+      <span class="cell"><span class="num" data-count="1249" data-format="id">1.249</span><span class="lbl" data-i18n="k173">Produk terjual di toko Shopee</span></span>
+      <span class="cell"><span class="num" data-count="4.9" data-format="id1">4,9</span><span class="lbl" data-i18n="k174">Rating keseluruhan toko</span></span>
+      <span class="cell"><span class="num" data-count="887" data-format="id">887</span><span class="lbl" data-i18n="k175">Penilaian dari pembeli</span></span>
     </a>
   </div>
 
@@ -303,9 +304,9 @@
         <p data-i18n="k202">Section ini membaca keseluruhan toko Shopee 2RC Digital Agency, bukan satu produk saja. Angkanya persis sebagaimana tercatat di Shopee, tanpa dibulatkan ke atas.</p>
       </div>
       <div class="bukti-deck reveal">
-        <div class="bcell"><div class="num">1.249</div><div class="lbl" data-i18n="k176">Produk terjual di keseluruhan toko</div></div>
-        <div class="bcell"><div class="num">4,9</div><div class="lbl" data-i18n="k177">Rating keseluruhan toko dari 5</div></div>
-        <div class="bcell"><div class="num">887</div><div class="lbl" data-i18n="k175">Penilaian dari pembeli</div></div>
+        <div class="bcell"><div class="num" data-count="1249" data-format="id">1.249</div><div class="lbl" data-i18n="k176">Produk terjual di keseluruhan toko</div></div>
+        <div class="bcell"><div class="num" data-count="4.9" data-format="id1">4,9</div><div class="lbl" data-i18n="k177">Rating keseluruhan toko dari 5</div></div>
+        <div class="bcell"><div class="num" data-count="887" data-format="id">887</div><div class="lbl" data-i18n="k175">Penilaian dari pembeli</div></div>
       </div>
       <p class="bukti-src reveal" data-i18n="k178">Data keseluruhan toko Shopee 2RC Digital Agency per 30 November 2026. <a class="text-link" href="https://shopee.co.id/shop/797551016" target="_blank" rel="noopener">Lihat toko dan semua ulasan di Shopee</a></p>
     </div>
@@ -450,11 +451,11 @@
         <h2 data-i18n="k155">Pertanyaan yang <span class="accent">Sering Datang</span></h2>
       </div>
       <div class="faqs">
-        <details class="faq reveal"><summary data-i18n="k184">Bagaimana cara memesan layanan 2RC?</summary><p data-i18n="k189">Anda dapat langsung checkout pada listing layanan di Shopee, atau berkonsultasi terlebih dahulu melalui WhatsApp. Keduanya berdiri sendiri; pilih yang paling nyaman untuk Anda.</p></details>
-        <details class="faq reveal"><summary data-i18n="k185">Berapa lama pengerjaannya?</summary><p data-i18n="k190">Sebagian besar layanan video selesai dalam 1x24 jam, sebagaimana tertulis pada halaman produknya di Shopee, dan Express Editing tersedia untuk kebutuhan yang lebih mendesak. Untuk dokumen, waktu persiapan tercatat sekitar 1 hari di toko kami.</p></details>
-        <details class="faq reveal"><summary data-i18n="k186">Apakah PDF hasil pindaian dapat diubah menjadi dokumen yang dapat diedit?</summary><p data-i18n="k191">Dapat. Dokumen hasil pindaian, seperti ijazah dan berkas administrasi, diubah menjadi Word yang dapat diedit dan dirapikan oleh tim kami secara manual. Untuk kebutuhan ini, mulai dari chat pada listing Convert File di Shopee.</p></details>
-        <details class="faq reveal"><summary data-i18n="k187">Bagaimana cara mengirim bahan dan menerima hasilnya?</summary><p data-i18n="k192">Bahan dikirim melalui chat Shopee atau WhatsApp sesudah Anda memesan, dan hasil akhir dikirim kembali melalui jalur yang sama.</p></details>
-        <details class="faq reveal"><summary data-i18n="k188">Apakah tersedia revisi?</summary><p data-i18n="k193">Ketentuan revisi mengikuti halaman produk masing-masing di Shopee. Sebagian layanan mencantumkannya secara tertulis, misalnya layanan Video YouTube mencantumkan revisi 3 kali.</p></details>
+        <details class="faq reveal"><summary data-i18n="k184">Bagaimana cara memesan layanan 2RC?</summary><div class="faq-a"><div class="faq-a-in"><p data-i18n="k189">Anda dapat langsung checkout pada listing layanan di Shopee, atau berkonsultasi terlebih dahulu melalui WhatsApp. Keduanya berdiri sendiri; pilih yang paling nyaman untuk Anda.</p></div></div></details>
+        <details class="faq reveal"><summary data-i18n="k185">Berapa lama pengerjaannya?</summary><div class="faq-a"><div class="faq-a-in"><p data-i18n="k190">Sebagian besar layanan video selesai dalam 1x24 jam, sebagaimana tertulis pada halaman produknya di Shopee, dan Express Editing tersedia untuk kebutuhan yang lebih mendesak. Untuk dokumen, waktu persiapan tercatat sekitar 1 hari di toko kami.</p></div></div></details>
+        <details class="faq reveal"><summary data-i18n="k186">Apakah PDF hasil pindaian dapat diubah menjadi dokumen yang dapat diedit?</summary><div class="faq-a"><div class="faq-a-in"><p data-i18n="k191">Dapat. Dokumen hasil pindaian, seperti ijazah dan berkas administrasi, diubah menjadi Word yang dapat diedit dan dirapikan oleh tim kami secara manual. Untuk kebutuhan ini, mulai dari chat pada listing Convert File di Shopee.</p></div></div></details>
+        <details class="faq reveal"><summary data-i18n="k187">Bagaimana cara mengirim bahan dan menerima hasilnya?</summary><div class="faq-a"><div class="faq-a-in"><p data-i18n="k192">Bahan dikirim melalui chat Shopee atau WhatsApp sesudah Anda memesan, dan hasil akhir dikirim kembali melalui jalur yang sama.</p></div></div></details>
+        <details class="faq reveal"><summary data-i18n="k188">Apakah tersedia revisi?</summary><div class="faq-a"><div class="faq-a-in"><p data-i18n="k193">Ketentuan revisi mengikuti halaman produk masing-masing di Shopee. Sebagian layanan mencantumkannya secara tertulis, misalnya layanan Video YouTube mencantumkan revisi 3 kali.</p></div></div></details>
       </div>
       <p class="after-works reveal"><span data-i18n="k303">Masih ada pertanyaan?</span> <a class="text-link" href="https://wa.me/6281554034879?text=Halo%202RC%2C%20saya%20ingin%20bertanya%20tentang%20layanan%202RC%20Digital%20Creative." target="_blank" rel="noopener" data-i18n="k277">Chat WhatsApp</a></p>
     </div>
@@ -500,7 +501,7 @@
   </a>
 </div>
 
-<script src="js/main.js?v=8" defer></script>
+<script src="js/main.js?v=9" defer></script>
   <div class="modal" id="modal-readme" hidden role="dialog" aria-modal="true" aria-labelledby="modal-readme-title"><div class="modal-backdrop" data-close></div><div class="modal-panel"><button class="modal-close" type="button" data-close data-i18n-aria="k348" aria-label="Tutup">&times;</button><h3 id="modal-readme-title">Readme</h3><p data-i18n="k304">Studio jasa edit video, convert dokumen, dan desain untuk penjual online dan UMKM.</p><p data-i18n="k349">Situs ini memuat tiga kelompok layanan: Edit Video, Convert dan Perapian Dokumen, serta Desain.</p><p data-i18n="k350">Pemesanan dilakukan melalui WhatsApp atau checkout pada listing layanan di Shopee. Tool convert gratis tersedia di <a class="text-link" href="https://whydiriki700.github.io/2rc-convert-web/">situs Convert 2RC</a>.</p></div></div>
   <div class="modal" id="modal-license" hidden role="dialog" aria-modal="true" aria-labelledby="modal-license-title"><div class="modal-backdrop" data-close></div><div class="modal-panel"><button class="modal-close" type="button" data-close data-i18n-aria="k348" aria-label="Tutup">&times;</button><h3 id="modal-license-title">License</h3><p data-i18n="k351">Seluruh konten situs ini dan karya dalam portofolio adalah milik 2RC Digital Creative dan klien masing-masing.</p><p data-i18n="k352">Dilarang memakai ulang, menyalin, atau memakai secara komersial konten dan karya tersebut tanpa izin tertulis dari pemiliknya.</p><p data-i18n="k353">Hasil layanan yang dibeli pembeli boleh dipakai pembeli sesuai kesepakatan pesanannya.</p></div></div>
 </body>

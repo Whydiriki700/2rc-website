@@ -1,6 +1,18 @@
 (function(){
   var header=document.querySelector('.site-header');
-  function onScroll(){ if(header) header.classList.toggle('scrolled', window.scrollY>8); }
+  var glow=document.querySelector('.hero-glow');
+  var glowMax=glow && glow.parentElement ? glow.parentElement.offsetHeight : 0;
+  var glowTick=false;
+  function updateGlow(){
+    glowTick=false;
+    if(reduced) return;
+    var y=window.scrollY;
+    glow.style.transform='translateY(' + Math.min(y*0.06,10).toFixed(1) + 'px)';
+  }
+  function onScroll(){
+    if(header) header.classList.toggle('scrolled', window.scrollY>8);
+    if(glow && !glowTick && window.scrollY<=glowMax){ glowTick=true; requestAnimationFrame(updateGlow); }
+  }
   window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
 
   var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -92,7 +104,7 @@
       ut.firstChild.textContent = t(uw && uw.classList.contains('open') ? 'ulasanClose' : 'ulasanOpen');
     }
     if (!reduced && 'IntersectionObserver' in window) {
-      document.querySelectorAll('.sec-head h2').forEach(splitWords);
+      document.querySelectorAll('.sec-head h2, .hero h1').forEach(splitWords);
     }
     try { localStorage.setItem('rc2lang', l); } catch (e) {}
   }
@@ -113,7 +125,10 @@
       el.style.transitionDelay = Math.min(i * 60, 300) + 'ms';
     });
     // Judul section muncul per kata
-    document.querySelectorAll('.sec-head h2').forEach(splitWords);
+    document.querySelectorAll('.sec-head h2, .hero h1').forEach(splitWords);
+    // Kata H1 tampil oleh kelas .in pada pembungkus hero yang ditambahkan saat muat
+    var heroEl = document.querySelector('.hero');
+    if (heroEl) heroEl.classList.add('in');
   }
   if (reduced || !('IntersectionObserver' in window)) {
     revealEls.forEach(function(el){ el.classList.add('in'); });
@@ -122,6 +137,67 @@
       es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); ro.unobserve(e.target); } });
     }, {threshold:.08});
     revealEls.forEach(function(el){ ro.observe(el); });
+  }
+
+  // Count-up angka bukti: diskret 320ms sekali per elemen, nilai akhir persis teks statis aslinya
+  var numEls = document.querySelectorAll('.num[data-count]');
+  if (!reduced && 'IntersectionObserver' in window && numEls.length) {
+    function bezierY(x){
+      var t = x;
+      for (var i = 0; i < 5; i++) {
+        var xt = 3*(1-t)*(1-t)*t*0.22 + 3*(1-t)*t*t*0.36 + t*t*t;
+        var dx = 3*(1-t)*(1-t)*0.22 + 6*(1-t)*t*(0.36-0.22) + 3*t*t*(1-0.36);
+        if (dx === 0) break;
+        t -= (xt - x) / dx;
+      }
+      return 3*(1-t)*(1-t)*t + 3*(1-t)*t*t + t*t*t;
+    }
+    function runCount(el){
+      var finalText = el.textContent;
+      var target = parseFloat(el.getAttribute('data-count'));
+      var dec = el.getAttribute('data-format') === 'id1' ? 1 : 0;
+      var fmt = new Intl.NumberFormat('id-ID', {minimumFractionDigits: dec, maximumFractionDigits: dec});
+      var steps = [0.5, 0.85];
+      var written = -1;
+      var t0 = null;
+      function frame(ts){
+        if (t0 === null) t0 = ts;
+        var p = Math.min((ts - t0) / 320, 1);
+        if (p >= 1) { el.textContent = finalText; return; }
+        var e = bezierY(p);
+        var si = 0;
+        while (si < steps.length && e >= steps[si]) si++;
+        if (si !== written) { written = si; el.textContent = fmt.format(target * (si === 0 ? 0 : steps[si - 1])); }
+        requestAnimationFrame(frame);
+      }
+      requestAnimationFrame(frame);
+    }
+    var cio = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { runCount(e.target); cio.unobserve(e.target); } });
+    }, {threshold:.4});
+    numEls.forEach(function(el){ cio.observe(el); });
+  }
+
+  // Kilau label Promo sekali saat Harga pertama terlihat; denyut WhatsApp sekali sesudah Harga terlewati
+  var hargaSec = document.getElementById('harga');
+  if (!reduced && 'IntersectionObserver' in window && hargaSec) {
+    var kio = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { hargaSec.classList.add('kilau-sudah'); kio.disconnect(); } });
+    }, {threshold:.15});
+    kio.observe(hargaSec);
+    var pulseBtns = [document.querySelector('.btn-head'), document.querySelector('.sticky-bar .btn-wa')];
+    pulseBtns.forEach(function(b){
+      if (b) b.addEventListener('animationend', function(ev){ if (ev.animationName === 'denyut') b.classList.remove('denyut'); });
+    });
+    var dio = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if (!e.isIntersecting && e.boundingClientRect.bottom < 0) {
+          pulseBtns.forEach(function(b){ if (b) b.classList.add('denyut'); });
+          dio.disconnect();
+        }
+      });
+    }, {threshold:0});
+    dio.observe(hargaSec);
   }
 
   // Bilah lengket mobile: muncul sesudah Layanan mulai terlewati, hilang saat pita CTA atau form terlihat
