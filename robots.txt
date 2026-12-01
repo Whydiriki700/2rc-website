@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://whydiriki700.github.io/2rc-website/sitemap.xml
+Sitemap: https://2rcdigitalcreative.my.id/sitemap.xml
