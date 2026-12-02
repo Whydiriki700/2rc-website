@@ -1,5 +1,6 @@
 (function(){
   var header=document.querySelector('.site-header');
+  var progres=header?header.querySelector('.progres'):null;
   var glow=document.querySelector('.hero-glow');
   var glowMax=glow && glow.parentElement ? glow.parentElement.offsetHeight : 0;
   var glowTick=false;
@@ -11,6 +12,7 @@
   }
   function onScroll(){
     if(header) header.classList.toggle('scrolled', window.scrollY>8);
+    if(progres){ var maks=document.documentElement.scrollHeight-window.innerHeight; var r=maks>0?Math.min(window.scrollY/maks,1):0; progres.style.transform='scaleX('+r.toFixed(4)+')'; }
     if(glow && !glowTick && window.scrollY<=glowMax){ glowTick=true; requestAnimationFrame(updateGlow); }
   }
   window.addEventListener('scroll', onScroll, {passive:true}); onScroll();
