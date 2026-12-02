@@ -255,6 +255,15 @@ h1,h2,h3{font-family:'Poppins',sans-serif;line-height:1.18;letter-spacing:-0.01e
 .btn-outline{background:transparent;color:var(--ink);border:2px solid var(--ink)}
 .btn-outline:hover{border-color:var(--brand);color:var(--brand)}
 .paket-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;align-items:stretch}
+/* Pemandu pilih paket di kepala Harga (paket UI/UX C2) */
+.pemandu{display:flex;flex-direction:column;gap:10px;margin:26px 0 6px}
+.pemandu-baris{display:flex;flex-wrap:wrap;gap:8px}
+.pchip{display:inline-flex;align-items:center;min-height:38px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-family:'Poppins',sans-serif;font-weight:600;font-size:13.5px;line-height:1.2;cursor:pointer;text-decoration:none;transition:background .16s var(--ease),color .16s var(--ease),border-color .16s var(--ease)}
+button.pchip:hover{border-color:var(--ink)}
+.pchip.aktif{background:var(--ink);border-color:var(--ink);color:#fff}
+.paket-cocok{border-color:var(--brand)!important;box-shadow:0 0 0 2px var(--brand),0 12px 26px rgba(34,56,74,.12)}
+.paket-group{scroll-margin-top:84px}
+.paket{scroll-margin-top:96px}
 .paket{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .16s var(--ease),transform .16s var(--ease),box-shadow .16s var(--ease);display:flex;flex-direction:column}
 .paket:hover{border-color:var(--brand)}
 .paket.open{border-color:var(--brand)}
