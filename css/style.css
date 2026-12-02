@@ -267,6 +267,10 @@ button.pchip:hover{border-color:var(--ink)}
 .paket{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .16s var(--ease),transform .16s var(--ease),box-shadow .16s var(--ease);display:flex;flex-direction:column}
 .paket:hover{border-color:var(--brand)}
 .paket.open{border-color:var(--brand)}
+/* Testimoni dipotong tampilan + Baca selengkapnya (paket UI/UX C3) */
+.testi blockquote.dipotong{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.baca{margin-top:10px;padding:4px 2px;background:none;border:none;cursor:pointer;font-family:'Poppins',sans-serif;font-weight:600;font-size:13.5px;color:var(--brand);text-decoration:underline;text-underline-offset:3px;transition:color .16s var(--ease)}
+.baca:hover{color:var(--ink)}
 /* Lightbox Koleksi Konsep Logo (paket UI/UX B1) */
 .logo-box{cursor:zoom-in}
 #modal-logo .modal-panel{max-width:560px}
