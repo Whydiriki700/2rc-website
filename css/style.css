@@ -628,8 +628,8 @@ button.pchip:hover{border-color:var(--ink)}
 }
 
 /* Layanan Motion Direction (arah VD 2026-12-03): kartu + popup karya. */
-.harga-status{display:flex;align-items:center;gap:9px;font-family:'Poppins',sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
-.harga-kotak{flex:none;width:9px;height:9px;background:var(--brand)}
+.layanan-harga{font-family:'Poppins',sans-serif;font-weight:700;font-size:19px;color:var(--ink)}
+.layanan-harga span{font-family:'Montserrat',sans-serif;font-weight:500;font-size:13.5px;color:var(--ink-soft)}
 .thumb-btn{display:block;width:100%;padding:0;border:none;background:none;cursor:pointer}
 .motion-panel{max-width:600px}
 .motion-sep{margin:24px 0 14px;padding-top:16px;border-top:1px solid var(--line);font-family:'Poppins',sans-serif;font-weight:600;font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink)}
