@@ -336,6 +336,21 @@ button.pchip:hover{border-color:var(--ink)}
 .bonus-list li{font-size:14px;color:rgba(246,245,243,.85);padding-left:20px;position:relative;flex:1 1 180px}
 .bonus-list li::before{content:'✓';position:absolute;left:0;color:var(--brand);font-weight:700}
 .bonus-note{margin-top:14px;font-size:13.5px;color:rgba(246,245,243,.7)}
+.buku-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;max-width:920px}
+.buku-card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .16s var(--ease),transform .16s var(--ease),box-shadow .16s var(--ease)}
+.buku-card:hover{border-color:var(--brand);transform:translateY(-3px)}
+.buku-card img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block}
+.buku-isi{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.buku-format{align-self:flex-start;font-family:'Montserrat',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green);background:rgba(34,101,67,.09);padding:5px 10px;border-radius:999px}
+.buku-isi h3{font-family:'Poppins',sans-serif;font-size:20px;font-weight:700;line-height:1.3}
+.buku-isi .btn-shopee{margin-top:auto;width:100%}
+@media (prefers-reduced-motion: reduce){
+  .buku-card{transition:none}
+  .buku-card:hover{transform:none}
+}
+@media (max-width:640px){
+  .buku-grid{grid-template-columns:1fr;max-width:420px}
+}
 @media (prefers-reduced-motion: reduce){
   .paket-detail,.paket-hint .chev{transition:none}
 }
