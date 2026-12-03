@@ -522,3 +522,21 @@ button.pchip:hover{border-color:var(--ink)}
 @media(prefers-reduced-motion:reduce){
   .cs-ava,.cs-float.open .cs-hava img,.cs-float.open .cs-row .ava,.cs-float.is-online .cs-dot::after{animation:none}
 }
+
+/* Section Operasional Tim (SOP Master 2026-12-03): pita navy sistem rumah, jadwal dua baris. */
+.ops{background:var(--ink);color:#F6F5F3}
+.ops .eyebrow{color:var(--mustard)}
+.ops h2{color:#fff}
+.ops h2 .accent{color:var(--mustard)}
+.ops-sub{max-width:620px;margin-top:10px;color:rgba(246,245,243,.78)}
+.ops-jadwal{margin-top:30px;background:rgba(246,245,243,.04);border:1px solid rgba(246,245,243,.13);border-radius:16px;padding:6px 30px}
+.ops-baris{display:flex;align-items:center;gap:16px;padding:22px 0}
+.ops-baris + .ops-baris{border-top:1px solid rgba(246,245,243,.13)}
+.ops-titik{flex:none;width:11px;height:11px;border-radius:50%;margin-top:2px}
+.ops-titik.buka{background:#1FA855}
+.ops-titik.tutup{background:#9AA3AB}
+.ops-isi{flex:1;min-width:0}
+.ops-hari{font-family:'Poppins',sans-serif;font-weight:700;font-size:17px;color:#fff}
+.ops-ket{font-size:14px;color:rgba(246,245,243,.72);margin-top:3px;line-height:1.55}
+.ops-jam{font-family:'Poppins',sans-serif;font-weight:800;font-size:21px;color:#fff;white-space:nowrap;font-variant-numeric:tabular-nums}
+@media(max-width:640px){.ops-jadwal{padding:2px 20px}.ops-baris{flex-wrap:wrap;gap:8px 12px;padding:18px 0}.ops-jam{font-size:18px;margin-left:27px}}
