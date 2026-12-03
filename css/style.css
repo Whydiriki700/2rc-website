@@ -528,7 +528,7 @@ button.pchip:hover{border-color:var(--ink)}
 .ops .eyebrow{color:var(--mustard)}
 .ops h2{color:#fff}
 .ops h2 .accent{color:var(--mustard)}
-.ops-sub{max-width:620px;margin-top:10px;color:rgba(246,245,243,.78)}
+.ops .sec-head p.ops-sub{max-width:620px;margin-top:10px;color:rgba(246,245,243,.78)}
 .ops-jadwal{margin-top:30px;background:rgba(246,245,243,.04);border:1px solid rgba(246,245,243,.13);border-radius:16px;padding:6px 30px}
 .ops-baris{display:flex;align-items:center;gap:16px;padding:22px 0}
 .ops-baris + .ops-baris{border-top:1px solid rgba(246,245,243,.13)}
