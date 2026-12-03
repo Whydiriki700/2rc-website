@@ -595,3 +595,44 @@ button.pchip:hover{border-color:var(--ink)}
   .buku-khusus.masuk .buku-sampul::after{animation:none}
   .buku-muse .buku-sampul img,.buku-muse .buku-sampul::before{animation:none}
 }
+
+/* Blok ulasan pembeli di kartu buku (arah VD 2026-12-03). */
+.buku-ulasan{border-top:1px solid var(--line);margin-top:18px;padding-top:16px}
+.ulasan-kepala{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.ulasan-label{font-family:'Poppins',sans-serif;font-weight:600;font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink)}
+.ulasan-ringkas{display:inline-flex;align-items:center;gap:7px;font-family:'Montserrat',sans-serif;font-weight:600;font-size:13px;color:var(--ink)}
+.bintang{position:relative;display:inline-block;line-height:0;flex:none}
+.bintang .bint-latar,.bintang .bint-isi{display:inline-flex;gap:1px}
+.bintang .bint-isi{position:absolute;left:0;top:0;overflow:hidden}
+.bintang svg{display:block}
+.ulasan-item{margin-top:14px}
+.ulasan-item + .ulasan-item{border-top:1px solid var(--line);padding-top:14px}
+.ulasan-atas{display:flex;align-items:center;gap:8px}
+.ulasan-nama{font-family:'Montserrat',sans-serif;font-weight:600;font-size:13.5px;color:var(--ink)}
+.ulasan-teks{font-family:'Montserrat',sans-serif;font-size:14px;line-height:1.55;color:var(--ink);margin-top:5px}
+.ulasan-teks.dipotong{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.ulasan-lain{display:none}
+.ulasan-lain.tampil{display:block}
+.ulasan-lain.tampil .ulasan-item{animation:ulasanMasuk .2s var(--ease) both}
+.ulasan-lain.tampil .ulasan-item:nth-child(2){animation-delay:.04s}
+.ulasan-lain.tampil .ulasan-item:nth-child(3){animation-delay:.08s}
+.ulasan-lain.tampil .ulasan-item:nth-child(4){animation-delay:.12s}
+@keyframes ulasanMasuk{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.ulasan-tombol{display:none;margin-top:8px;padding:0;background:none;border:none;cursor:pointer;font-family:'Poppins',sans-serif;font-weight:600;font-size:13.5px;color:var(--brand)}
+.ulasan-tombol.ada{display:inline-block}
+.ulasan-tombol:hover{text-decoration:underline}
+.ulasan-alih{margin-top:14px;padding:0;background:none;border:none;cursor:pointer;font-family:'Poppins',sans-serif;font-weight:600;font-size:13.5px;color:var(--brand)}
+.ulasan-alih:hover{text-decoration:underline}
+@media (prefers-reduced-motion: reduce){
+  .ulasan-lain.tampil .ulasan-item{animation:none}
+}
+
+/* Layanan Motion Direction (arah VD 2026-12-03): kartu + popup karya. */
+.harga-status{display:flex;align-items:center;gap:9px;font-family:'Poppins',sans-serif;font-weight:600;font-size:15px;color:var(--ink)}
+.harga-kotak{flex:none;width:9px;height:9px;background:var(--brand)}
+.thumb-btn{display:block;width:100%;padding:0;border:none;background:none;cursor:pointer}
+.motion-panel{max-width:600px}
+.motion-sep{margin:24px 0 14px;padding-top:16px;border-top:1px solid var(--line);font-family:'Poppins',sans-serif;font-weight:600;font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink)}
+.motion-item{margin-top:16px}
+.motion-item video{width:100%;max-height:62vh;object-fit:contain;background:#0b0b0c;border-radius:10px;display:block}
+.motion-ket{font-family:'Montserrat',sans-serif;font-size:13.5px;line-height:1.55;color:var(--ink-soft);margin-top:7px}
