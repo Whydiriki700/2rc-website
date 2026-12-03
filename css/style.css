@@ -634,5 +634,5 @@ button.pchip:hover{border-color:var(--ink)}
 .motion-panel{max-width:600px}
 .motion-sep{margin:24px 0 14px;padding-top:16px;border-top:1px solid var(--line);font-family:'Poppins',sans-serif;font-weight:600;font-size:12px;letter-spacing:1.8px;text-transform:uppercase;color:var(--ink)}
 .motion-item{margin-top:16px}
-.motion-item video{width:100%;max-height:62vh;object-fit:contain;background:#0b0b0c;border-radius:10px;display:block}
+.motion-item video{width:min(100%,34.875vh);aspect-ratio:9/16;height:auto;object-fit:contain;background:#0b0b0c;border-radius:10px;display:block;margin:0 auto}
 .motion-ket{font-family:'Montserrat',sans-serif;font-size:13.5px;line-height:1.55;color:var(--ink-soft);margin-top:7px}
