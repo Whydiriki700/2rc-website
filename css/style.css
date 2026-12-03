@@ -344,6 +344,17 @@ button.pchip:hover{border-color:var(--ink)}
 .buku-format{align-self:flex-start;font-family:'Montserrat',sans-serif;font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--green);background:rgba(34,101,67,.09);padding:5px 10px;border-radius:999px}
 .buku-isi h3{font-family:'Poppins',sans-serif;font-size:20px;font-weight:700;line-height:1.3}
 .buku-isi .btn-shopee{margin-top:auto;width:100%}
+.buku-galeri-label{font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);margin-top:6px}
+.buku-galeri{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.gal-thumb{padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--surface);cursor:pointer;aspect-ratio:1/1;transition:border-color .16s var(--ease),transform .16s var(--ease)}
+.gal-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.gal-thumb:hover{border-color:var(--brand);transform:translateY(-2px)}
+.galeri-panel{max-width:560px}
+.gal-besar{width:100%;max-height:70vh;object-fit:contain;border-radius:10px;display:block}
+.gal-ket{margin-top:12px;font-size:14px;color:var(--ink-soft);text-align:center}
+@media (max-width:640px){
+  .buku-galeri{gap:6px}
+}
 @media (prefers-reduced-motion: reduce){
   .buku-card{transition:none}
   .buku-card:hover{transform:none}
